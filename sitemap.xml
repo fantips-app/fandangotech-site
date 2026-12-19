@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://fandangotech.com.ng/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://fandangotech.com.ng/founder-portrait.jpg</image:loc>
+      <image:title>Ikenyiri Micheal Chiemezuo, Founder and CEO of FANDANGO TECH NG</image:title>
+      <image:caption>Founder and Chief Executive Officer of FANDANGO TECH NG, Port Harcourt, Rivers State, Nigeria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-banner.jpg</image:loc>
+      <image:title>FANDANGO TECH NG official brand banner</image:title>
+      <image:caption>FANDANGO TECH NG — Digital Infrastructure, Websites, Apps, Automations — fandangotech.com.ng, Port Harcourt, Nigeria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-studio-hq.jpg</image:loc>
+      <image:title>FANDANGO TECH NG executive studio</image:title>
+      <image:caption>FANDANGO TECH NG executive studio workspace, Port Harcourt, Rivers State, Nigeria</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-product-showcase.jpg</image:loc>
+      <image:title>FANDANGO TECH NG product showcase</image:title>
+      <image:caption>FANDANGO TECH NG website on laptop and smartphones — fandangotech.com.ng</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-services-card.jpg</image:loc>
+      <image:title>FANDANGO TECH NG services card</image:title>
+      <image:caption>FANDANGO TECH NG services overview — Port Harcourt, Rivers State, Nigeria — fandangotech.com.ng</image:caption>
+    </image:image>
+  </url>
+</urlset>
