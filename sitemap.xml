@@ -1,45 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!--
-  SEO note: URLs use the live GitHub Pages address
-  https://fantips-app.github.io/fandangotech-site/ while the custom domain
-  https://fandangotech.com.ng/ is still pending activation on GO54.
-  Once https://fandangotech.com.ng/ is active, replace every
-  "https://fantips-app.github.io/fandangotech-site/" with "https://fandangotech.com.ng/".
--->
+<!-- SEO: custom domain https://fandangotech.com.ng/ (GitHub Pages). -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://fantips-app.github.io/fandangotech-site/</loc>
+    <loc>https://fandangotech.com.ng/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://fantips-app.github.io/fandangotech-site/images/fandango-tech-ng-logo.png</image:loc>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-logo.png</image:loc>
       <image:title>FANDANGO TECH NG official logo</image:title>
       <image:caption>Official logo of FANDANGO TECH NG, a Nigerian technology company</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://fantips-app.github.io/fandangotech-site/founder-portrait.jpg</image:loc>
+      <image:loc>https://fandangotech.com.ng/founder-portrait.jpg</image:loc>
       <image:title>Ikenyiri Micheal Chiemezuo (Fandango), Founder and CEO of FANDANGO TECH NG</image:title>
       <image:caption>Ikenyiri Micheal Chiemezuo, Founder and Chief Executive Officer of FANDANGO TECH NG, Port Harcourt, Rivers State, Nigeria</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://fantips-app.github.io/fandangotech-site/images/fandango-tech-ng-banner.jpg</image:loc>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-banner.jpg</image:loc>
       <image:title>FANDANGO TECH NG official brand banner</image:title>
       <image:caption>FANDANGO TECH NG — Nigerian technology company: digital infrastructure, websites, apps and automations — Port Harcourt, Nigeria</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://fantips-app.github.io/fandangotech-site/images/fandango-tech-ng-studio-hq.jpg</image:loc>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-studio-hq.jpg</image:loc>
       <image:title>FANDANGO TECH NG executive studio</image:title>
       <image:caption>FANDANGO TECH NG executive studio workspace, Port Harcourt, Rivers State, Nigeria</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://fantips-app.github.io/fandangotech-site/images/fandango-tech-ng-product-showcase.jpg</image:loc>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-product-showcase.jpg</image:loc>
       <image:title>FANDANGO TECH NG product showcase</image:title>
       <image:caption>FANDANGO TECH NG website on laptop and smartphones — Port Harcourt, Nigeria</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://fantips-app.github.io/fandangotech-site/images/fandango-tech-ng-services-card.jpg</image:loc>
+      <image:loc>https://fandangotech.com.ng/images/fandango-tech-ng-services-card.jpg</image:loc>
       <image:title>FANDANGO TECH NG services card</image:title>
       <image:caption>FANDANGO TECH NG services overview — Port Harcourt, Rivers State, Nigeria</image:caption>
     </image:image>
