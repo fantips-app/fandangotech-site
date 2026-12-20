@@ -1,4 +1,7 @@
+# SEO note: the sitemap URL uses the live GitHub Pages address while
+# https://fandangotech.com.ng/ is still pending on GO54. Once the custom
+# domain is active, change the Sitemap line to https://fandangotech.com.ng/sitemap.xml
 User-agent: *
 Allow: /
 
-Sitemap: https://fandangotech.com.ng/sitemap.xml
+Sitemap: https://fantips-app.github.io/fandangotech-site/sitemap.xml
